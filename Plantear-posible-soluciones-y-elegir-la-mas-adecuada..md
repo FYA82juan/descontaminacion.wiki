@@ -23,4 +23,7 @@ Si está dentro de tus posibilidades, invierte en energía renovable. Compra pan
 8.Opta por productos reutilizables:
 Sabemos que quieres y necesitas una vida más cómoda, pero los productos desechables para necesidades de larga duración son una de las causas más graves de acumulación de desechos no biodegradables.
 
-yo voto por la 7 porque la energía renovable puede salvar el medio ambiente
+yo voto por la 7 porque la energía renovable puede salvar
+el medio ambiente porque tiene energía ecológica y renovable
+así invitaremos a la gente a construir energía mejor y de
+mejor cálida.
