@@ -5,11 +5,12 @@ Cartón:
 
 Tubos PVC:
 
-![tubo-pvc-presion-pn16-gris-rigido](https://user-images.githubusercontent.com/102619646/172459093-dec3741d-15af-445a-bcfc-a05e1df45634.jpg)
+
+![images](https://user-images.githubusercontent.com/102619646/172460578-8ce65189-70af-4301-aae6-7075d67e6d46.jpg)
 
 Elices:
 
-![elices-parrot-bebop-11-0342eaee23fc84df1015561412435804-1024-1024](https://user-images.githubusercontent.com/102619646/172459700-e824a3ac-b0a9-4703-930e-81a5afbf65cf.jpg)
+
 
 Mallas:
 
