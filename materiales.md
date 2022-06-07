@@ -19,6 +19,8 @@ Tarro:
 
 ![s-l300](https://user-images.githubusercontent.com/102619646/172461631-cf56dfe5-1884-42d3-b00c-e96f31a33885.jpg)
 
+Palitos:
+
 
 
 
