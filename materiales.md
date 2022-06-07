@@ -17,7 +17,8 @@ Mallas:
 
 Tarro:
 
-![40e2cb1a89cd6ef4424eb7ca9afb7408b5f457fb](https://user-images.githubusercontent.com/102619646/172461219-f8c65035-a418-40cd-a560-147fa5abddba.png)
+![s-l300](https://user-images.githubusercontent.com/102619646/172461631-cf56dfe5-1884-42d3-b00c-e96f31a33885.jpg)
+
 
 
 
