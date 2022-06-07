@@ -10,6 +10,7 @@ Tubos PVC:
 
 Elices:
 
+![6e2c64fa-9dcb-4034-aa5c-394adb25c563](https://user-images.githubusercontent.com/102619646/172460714-8f29e7f9-0d5b-4d99-9886-e42bead7593b.jpg)
 
 
 Mallas:
