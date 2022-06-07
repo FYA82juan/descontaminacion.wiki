@@ -9,6 +9,11 @@ Tubos PVC:
 
 Elices:
 
-
 ![elices-parrot-bebop-11-0342eaee23fc84df1015561412435804-1024-1024](https://user-images.githubusercontent.com/102619646/172459700-e824a3ac-b0a9-4703-930e-81a5afbf65cf.jpg)
+
+Mallas:
+
+![images](https://user-images.githubusercontent.com/102619646/172460230-19e725a3-1f1d-4c10-a748-a98adc1d4406.jpg)
+
+
 
