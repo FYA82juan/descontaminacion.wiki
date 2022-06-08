@@ -1,4 +1,5 @@
 MATERIALES:
+
 Cartón:
 
 ![medidas-de-carton-tipo-onda](https://user-images.githubusercontent.com/102619646/172458564-59cefbd3-2927-429b-8f5d-4140f6790bb5.jpg)
@@ -20,6 +21,8 @@ Tarro:
 ![s-l300](https://user-images.githubusercontent.com/102619646/172461631-cf56dfe5-1884-42d3-b00c-e96f31a33885.jpg)
 
 Palitos:
+
+![images](https://user-images.githubusercontent.com/102619646/172721331-97f0eb9d-3bd3-4ad4-8313-d996882035b8.jpg)
 
 
 
