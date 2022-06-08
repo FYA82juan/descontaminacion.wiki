@@ -24,6 +24,18 @@ Palitos:
 
 ![images](https://user-images.githubusercontent.com/102619646/172721331-97f0eb9d-3bd3-4ad4-8313-d996882035b8.jpg)
 
+Plástico:
+
+![download](https://user-images.githubusercontent.com/102619646/172721641-44215d0b-0751-4c93-aed7-88a0765a7675.jpg)
+
+Tubo de manguera:
+
+![download](https://user-images.githubusercontent.com/102619646/172722114-0777410a-9f84-43f7-b1e2-504a703d0952.jpg)
+
+
+
+
+
 
 
 
